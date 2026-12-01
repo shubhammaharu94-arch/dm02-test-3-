@@ -1,0 +1,8 @@
+{
+  "name": "Glow Skin Storefront",
+  "description": "Glow Skin skincare storefront featuring minimalist daily routines, ingredient guides, and 14 skincare essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
